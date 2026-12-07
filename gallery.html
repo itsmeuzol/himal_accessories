@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photo gallery of phone cases, chargers, earphones and power banks at Himal Mobile Accessories.">
+  <title>Gallery | Himal Mobile Accessories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main-content">
+    <div class="container">
+
+      <h1>Photo Gallery</h1>
+      <p class="page-intro">Click any photo to see a larger version. Press Esc or click the close button to go back.</p>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 id="gallery-title">Our Accessories</h2>
+
+        <div class="gallery-row">
+          <button class="thumb" type="button" aria-label="Open larger photo: phone cases">
+            <img src="images/gallery1.jpg" alt="Phone cases in different colours">
+          </button>
+          <button class="thumb" type="button" aria-label="Open larger photo: charger">
+            <img src="images/gallery2.jpg" alt="Fast charger with a cable">
+          </button>
+          <button class="thumb" type="button" aria-label="Open larger photo: earphones">
+            <img src="images/gallery3.jpg" alt="Wireless earbuds in a charging case">
+          </button>
+          <button class="thumb" type="button" aria-label="Open larger photo: power bank">
+            <img src="images/gallery4.jpg" alt="Power bank charging a phone">
+          </button>
+          <button class="thumb" type="button" aria-label="Open larger photo: screen protector">
+            <img src="images/gallery5.jpg" alt="Screen protector on a phone">
+          </button>
+          <button class="thumb" type="button" aria-label="Open larger photo: accessories">
+            <img src="images/gallery6.jpg" alt="Phone accessories on a table">
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Lightbox (hidden until a photo is clicked) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Larger photo">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close photo">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
